@@ -1,0 +1,24 @@
+body {
+    background-color: black;
+    color: white;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+.container {
+    width: 50%;
+    margin-left: 25%;
+    padding: 20px; 
+}
+
+h1 {
+    font-family: 'Libre+Baskerville', serif;
+    text-transform: uppercase;
+    font-size: 2.5em;
+}
+
+img {
+    width: 50%;
+    border: 5px solid white;
+    margin-bottom: 20px;
+}
